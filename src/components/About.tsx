@@ -22,25 +22,45 @@ const About = () => {
         </div>
 
         <div className="max-w-4xl mx-auto">
+
+          {/* ABOUT TEXT */}
           <div className="text-center mb-12">
+
             <p className="text-lg md:text-xl text-gray-300 leading-relaxed mb-8">
-              Highly skilled and results-driven <span className="text-blue-400 font-semibold">Flutter Developer</span> with 
-              over 4 years of experience building cross-platform mobile applications. Proficient in Firebase, Supabase, 
-              REST APIs, and advanced state management solutions including BLoC, Riverpod, GetX, and Provider.
+              I am a highly skilled and results-driven <span className="text-blue-400 font-semibold">Flutter Developer</span> 
+              with over 4 years of experience building scalable cross-platform mobile applications.
+              I have worked across multiple professional environments including software companies, freelancing,
+              and startup founding roles.
             </p>
+
             <p className="text-lg text-gray-300 leading-relaxed mb-8">
-              I have a proven track record of delivering scalable apps across diverse domains including healthcare, 
-              fintech, IoT, AI, and lifestyle applications. My expertise spans from freelancing on platforms like 
-              Upwork and Fiverr to working with established software companies and founding my own venture, 
-              <span className="text-emerald-400 font-semibold"> Logic Loomer Pvt Ltd</span>.
+              I started my professional journey at <span className="text-emerald-400 font-semibold">Xenova Soft</span>, 
+              where I gained strong industry experience in building production-level applications.
+              Later, I founded <span className="text-emerald-400 font-semibold">Logic Loomer Pvt Ltd</span>, where I led
+              development, architecture, and delivery of multiple client and product-based applications.
+              Currently, I am building and leading <span className="text-orange-400 font-semibold">Periformes</span>, a new
+              software startup focused on modern digital products and scalable solutions.
             </p>
+
+            <p className="text-lg text-gray-300 leading-relaxed mb-8">
+              I have also contributed to the open-source ecosystem by publishing <span className="text-purple-400 font-semibold">3 Flutter/Dart packages</span> 
+              on pub.dev, helping developers build faster and more efficiently.
+            </p>
+
+            <p className="text-lg text-gray-300 leading-relaxed mb-8">
+              Beyond tools and frameworks, I am highly adaptable and can quickly learn and work with any new technology stack.
+              I am a strong problem solver with a deep understanding of system architecture, clean code principles, and scalable
+              software design. I focus on breaking complex problems into clear steps and building efficient, maintainable solutions.
+            </p>
+
             <p className="text-lg text-gray-300 leading-relaxed">
-              I excel at publishing applications to both App Store and Play Store, collaborating effectively with 
-              clients, and ensuring top-notch performance through clean architecture and MVVM patterns.
+              My strengths include fast learning, architectural thinking, system design clarity, and delivering high-quality
+              production-ready applications across mobile and backend ecosystems.
             </p>
+
           </div>
 
-          {/* Stats Grid */}
+          {/* STATS GRID */}
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
             {stats.map((stat, index) => (
               <div key={index} className="text-center group">
@@ -52,6 +72,7 @@ const About = () => {
               </div>
             ))}
           </div>
+
         </div>
       </div>
     </section>
